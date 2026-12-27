@@ -26,6 +26,10 @@ keywords:
 
 *Note on independence and transparency: This guide is written from the practical perspective of a long-term Delhi NCR resident who has dealt with monsoon termites in an independent floor, German cockroaches in a high-rise modular kitchen, and winter car-engine rats in a basement parking lot. Pricing ranges reflect publicly listed 2026 market figures across Delhi NCR providers and may vary by pincode, floor area, seasonal offers, and infestation severity. Always verify current quotes and written warranty terms directly with the provider before booking.*
 
+> **Companion Deep-Dive Guides in This Repository:**
+> - **[Anti-Termite (*Deemak*) Treatment Guide — BIS IS 6313 (2026)](./anti-termite-guide/README.md)** (6,539 prose words)
+> - **[Cockroach Control Guide for Delhi NCR Homes & Modular Kitchens (2026)](./cockroach-control-guide/README.md)** (5,084 prose words)
+
 ---
 
 ## Table of Contents

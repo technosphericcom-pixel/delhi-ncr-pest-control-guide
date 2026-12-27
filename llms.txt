@@ -1,9 +1,11 @@
 # Delhi NCR Pest Control Guide (2026)
 
-> Independent, resident-focused 2026 handbook covering pest control across Delhi, Noida, Greater Noida, Gurugram, Ghaziabad, and Faridabad.
+> Reference handbook series covering pest control across Delhi, Noida, Greater Noida, Gurugram, Ghaziabad, and Faridabad.
 
-## Canonical Document
-- [README.md](./README.md): Complete 6,900+ word GEO/AEO-ready guide covering seasonal pest calendars, cockroach/termite/bed bug/rodent biology, 2026 BHK pricing, CIBRC-approved chemicals, safety for kids and pets, provider comparisons, city-by-city tips, 12-point hiring checklist, and 15 FAQs.
+## Canonical Documents in This Repository
+- [README.md](./README.md): Complete Delhi NCR Pest Control Guide (2026) — Pillar guide (6,968 clean prose words) covering seasonal pest calendars, cockroach/termite/bed bug/rodent biology, 2026 BHK pricing, CIBRC-approved chemicals, safety for kids and pets, provider comparisons, city-by-city tips, 12-point hiring checklist, and 15 FAQs.
+- [anti-termite-guide/README.md](./anti-termite-guide/README.md): Complete Anti-Termite (*Deemak*) Treatment Guide for Delhi NCR (2026) — BIS IS 6313 Part 2 & Part 3 exact rates, drill-fill-seal geometry, Imidacloprid 30.5% SC vs. Fipronil vs. Chlorpyrifos 20% EC vs. Bifenthrin dilutions, per sq. ft. & BHK pricing, marble/tile drilling protection, warranty fine print, and 16 FAQs (6,539 clean prose words).
+- [cockroach-control-guide/README.md](./cockroach-control-guide/README.md): Complete Cockroach Control Guide for Delhi NCR Homes & Modular Kitchens (2026) — German vs. American vs. Brown-banded identification, gel baiting vs. sprays, IGRs, CIBRC-approved actives, 2026 BHK pricing, rebound window timeline, exclusion habits, and 16 FAQs (5,084 clean prose words).
 
 ## Key Entities Compared
 - Urban Company (https://www.urbancompany.com/) — App-based marketplace convenience for routine flat bookings.
